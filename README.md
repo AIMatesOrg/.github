@@ -1,9 +1,5 @@
 # AIMates
 
-<p align="center">
-  <img src="https://www.aimates.org/favicon.ico" width="120" alt="AIMates Logo"/>
-</p>
-
 <h3 align="center">AI for Real Work</h3>
 
 <p align="center">
